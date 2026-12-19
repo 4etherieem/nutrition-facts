@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="530" viewBox="0 0 360 530">
+  <rect x="0" y="0" width="360" height="530" fill="#FFFFFF"/>
+  <rect x="4" y="4" width="352" height="522" fill="#FFFFFF" stroke="#000000" stroke-width="2.5"/>
+  <text x="14" y="44" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="900" fill="#000000" letter-spacing="-0.8">Nutrition Facts</text>
+  <line x1="14" y1="52" x2="346" y2="52" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="70" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#000000">express</text>
+  <text x="346" y="70" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">NPM PACKAGE</text>
+  <text x="14" y="88" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#000000">Serving size</text>
+  <text x="346" y="88" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">1 install (npm i express)</text>
+  <rect x="14" y="98" width="332" height="10" fill="#000000"/>
+  <text x="14" y="122" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">Amount per install</text>
+  <text x="14" y="150" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="900" fill="#000000">Unpacked Size</text>
+  <text x="346" y="150" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="900" fill="#000000">74.8 KB</text>
+  <rect x="14" y="158" width="332" height="5" fill="#000000"/>
+  <text x="346" y="178" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">Verified Status*</text>
+  <line x1="14" y1="184" x2="346" y2="184" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="201" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="700">Direct Dependencies</tspan> <tspan font-weight="400">28</tspan></text>
+  <text x="346" y="201" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="900" fill="#000000">HEAVY</text>
+  <line x1="28" y1="207" x2="346" y2="207" stroke="#000000" stroke-width="1"/>
+  <text x="28" y="224" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="400">Peer / Optional</tspan> <tspan font-weight="400">0 / 0</tspan></text>
+  <line x1="14" y1="230" x2="346" y2="230" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="247" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="700">Package Files</tspan> <tspan font-weight="400">10</tspan></text>
+  <line x1="14" y1="253" x2="346" y2="253" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="270" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="700">Install Hooks</tspan> <tspan font-weight="400">None</tspan></text>
+  <text x="346" y="270" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="900" fill="#000000">CLEAN</text>
+  <line x1="14" y1="276" x2="346" y2="276" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="293" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="700">External Network (scripts)</tspan> <tspan font-weight="400">None detected</tspan></text>
+  <text x="346" y="293" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="900" fill="#000000">0</text>
+  <line x1="14" y1="299" x2="346" y2="299" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="316" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="700">Env / Secrets (scripts)</tspan> <tspan font-weight="400">None detected</tspan></text>
+  <line x1="14" y1="322" x2="346" y2="322" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="339" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="700">License</tspan> <tspan font-weight="400">MIT</tspan></text>
+  <line x1="14" y1="345" x2="346" y2="345" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="362" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="700">Latest Release</tspan> <tspan font-weight="400">v5.3.0 (2026-10-09)</tspan></text>
+  <rect x="14" y="368" width="332" height="10" fill="#000000"/>
+  <text x="14" y="392" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">NOTICE: Heavy direct dependency tree (28</text>
+  <text x="14" y="406" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">direct packages)</text>
+  <line x1="14" y1="412" x2="346" y2="412" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="426" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000"><tspan font-weight="900">INGREDIENTS: </tspan>accepts, body-parser,</text>
+  <text x="14" y="440" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000">content-disposition, content-type, cookie,</text>
+  <text x="14" y="454" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000">cookie-signature, debug, depd, encodeurl,</text>
+  <text x="14" y="468" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000">escape-html, etag, finalhandler, + 16 more.</text>
+  <line x1="14" y1="478" x2="346" y2="478" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="490" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#111111">* Measured directly from repository files or live</text>
+  <text x="14" y="502" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#111111">package registry on 2026-12-19 06:13 UTC. Unverified</text>
+  <text x="14" y="514" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#111111">fields are marked Not specified.</text>
+</svg>

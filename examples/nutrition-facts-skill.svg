@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="459" viewBox="0 0 360 459">
+  <rect x="0" y="0" width="360" height="459" fill="#FFFFFF"/>
+  <rect x="4" y="4" width="352" height="451" fill="#FFFFFF" stroke="#000000" stroke-width="2.5"/>
+  <text x="14" y="44" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="900" fill="#000000" letter-spacing="-0.8">Nutrition Facts</text>
+  <line x1="14" y1="52" x2="346" y2="52" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="70" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#000000">nutrition-facts</text>
+  <text x="346" y="70" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">SKILL.MD</text>
+  <text x="14" y="88" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#000000">Serving size</text>
+  <text x="346" y="88" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">1 agent skill load</text>
+  <rect x="14" y="98" width="332" height="10" fill="#000000"/>
+  <text x="14" y="122" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">Amount per install</text>
+  <text x="14" y="150" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="900" fill="#000000">Est. Context Load</text>
+  <text x="346" y="150" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="900" fill="#000000">~618 tok</text>
+  <rect x="14" y="158" width="332" height="5" fill="#000000"/>
+  <text x="346" y="178" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">Verified Status*</text>
+  <line x1="14" y1="184" x2="346" y2="184" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="201" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="700">SKILL.md Length</tspan> <tspan font-weight="400">49 lines (2.4 KB)</tspan></text>
+  <line x1="14" y1="207" x2="346" y2="207" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="224" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="700">Bundled Files</tspan> <tspan font-weight="400">4 files (45.0 KB)</tspan></text>
+  <line x1="14" y1="230" x2="346" y2="230" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="247" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="700">Executable Scripts</tspan> <tspan font-weight="400">1</tspan></text>
+  <text x="346" y="247" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="900" fill="#000000">CHECK</text>
+  <line x1="14" y1="253" x2="346" y2="253" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="270" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="700">Shell / Install Cmds</tspan> <tspan font-weight="400">3 patterns</tspan></text>
+  <text x="346" y="270" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="900" fill="#000000">CHECK</text>
+  <line x1="14" y1="276" x2="346" y2="276" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="293" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="700">External Network Hosts</tspan> <tspan font-weight="400">1 host</tspan></text>
+  <text x="346" y="293" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="900" fill="#000000">CHECK</text>
+  <line x1="14" y1="299" x2="346" y2="299" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="316" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="700">Env / Secret Refs</tspan> <tspan font-weight="400">2 vars</tspan></text>
+  <text x="346" y="316" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="900" fill="#000000">CHECK</text>
+  <line x1="14" y1="322" x2="346" y2="322" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="339" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="700">License</tspan> <tspan font-weight="400">MIT</tspan></text>
+  <rect x="14" y="345" width="332" height="10" fill="#000000"/>
+  <text x="14" y="369" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000"><tspan font-weight="900">INGREDIENTS: </tspan>script:scripts/nutrition_facts.py,</text>
+  <text x="14" y="383" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000">host:api.github.com, env:GH_TOKEN,</text>
+  <text x="14" y="397" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000">env:GITHUB_TOKEN.</text>
+  <line x1="14" y1="407" x2="346" y2="407" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="419" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#111111">* Measured directly from repository files or live</text>
+  <text x="14" y="431" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#111111">package registry on 2026-12-19 06:13 UTC. Unverified</text>
+  <text x="14" y="443" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#111111">fields are marked Not specified.</text>
+</svg>

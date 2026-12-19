@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="422" viewBox="0 0 360 422">
+  <rect x="0" y="0" width="360" height="422" fill="#FFFFFF"/>
+  <rect x="4" y="4" width="352" height="414" fill="#FFFFFF" stroke="#000000" stroke-width="2.5"/>
+  <text x="14" y="44" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="900" fill="#000000" letter-spacing="-0.8">Nutrition Facts</text>
+  <line x1="14" y1="52" x2="346" y2="52" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="70" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#000000">requests</text>
+  <text x="346" y="70" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">PYPI PACKAGE</text>
+  <text x="14" y="88" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#000000">Serving size</text>
+  <text x="346" y="88" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">1 install (pip install requests)</text>
+  <rect x="14" y="98" width="332" height="10" fill="#000000"/>
+  <text x="14" y="122" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">Amount per install</text>
+  <text x="14" y="150" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="900" fill="#000000">Package Size</text>
+  <text x="346" y="150" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="900" fill="#000000">71.4 KB</text>
+  <rect x="14" y="158" width="332" height="5" fill="#000000"/>
+  <text x="346" y="178" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#000000">Verified Status*</text>
+  <line x1="14" y1="184" x2="346" y2="184" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="201" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="700">Core Dependencies</tspan> <tspan font-weight="400">4</tspan></text>
+  <line x1="28" y1="207" x2="346" y2="207" stroke="#000000" stroke-width="1"/>
+  <text x="28" y="224" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="400">Optional / Extras</tspan> <tspan font-weight="400">2</tspan></text>
+  <line x1="14" y1="230" x2="346" y2="230" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="247" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="700">Distribution</tspan> <tspan font-weight="400">Wheel + sdist</tspan></text>
+  <text x="346" y="247" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="900" fill="#000000">CLEAN</text>
+  <line x1="14" y1="253" x2="346" y2="253" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="270" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="700">Python Requires</tspan> <tspan font-weight="400">&gt;=3.10</tspan></text>
+  <line x1="14" y1="276" x2="346" y2="276" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="293" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="700">License</tspan> <tspan font-weight="400">Apache-2.0</tspan></text>
+  <line x1="14" y1="299" x2="346" y2="299" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="316" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000"><tspan font-weight="700">Latest Release</tspan> <tspan font-weight="400">v2.34.2 (2026-05-14)</tspan></text>
+  <rect x="14" y="322" width="332" height="10" fill="#000000"/>
+  <text x="14" y="346" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000"><tspan font-weight="900">INGREDIENTS: </tspan>charset_normalizer, idna, urllib3,</text>
+  <text x="14" y="360" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000">certifi.</text>
+  <line x1="14" y1="370" x2="346" y2="370" stroke="#000000" stroke-width="1"/>
+  <text x="14" y="382" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#111111">* Measured directly from repository files or live</text>
+  <text x="14" y="394" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#111111">package registry on 2026-12-19 06:13 UTC. Unverified</text>
+  <text x="14" y="406" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#111111">fields are marked Not specified.</text>
+</svg>
