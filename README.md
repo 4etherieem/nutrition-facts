@@ -1,16 +1,38 @@
-# nutrition-facts
-
-**See what is inside a GitHub repo, npm/PyPI package, or agent skill before you install it.**
-
-`nutrition-facts` turns a target into a black-and-white FDA-style **Nutrition Facts** card. The card is generated from local files or live registry metadata, then written as SVG, HTML, and optional PNG. Every number on the label is measured. Anything that cannot be verified is printed as `Not specified`.
-
 <p align="center">
-  <img src="examples/showcase.png" alt="Nutrition Facts cards for the express npm package and the nutrition-facts agent skill" width="920" />
+  <img src="assets/banner.png" alt="nutrition-facts banner with logo, title, and example Nutrition Facts cards" width="100%" />
 </p>
 
-```bash
-npx skills add 4etherieem/nutrition-facts
-```
+<p align="center">
+  <img src="assets/logo.png" alt="nutrition-facts logo" width="96" height="96" />
+</p>
+
+<h1 align="center">nutrition-facts</h1>
+
+<p align="center">
+  <strong>See what is inside a GitHub repo, npm/PyPI package, or agent skill before you install it.</strong>
+</p>
+
+<p align="center">
+  <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-111111?style=for-the-badge" />
+  <img alt="Python 3.9+" src="https://img.shields.io/badge/python-3.9%2B-111111?style=for-the-badge" />
+  <img alt="Zero dependencies" src="https://img.shields.io/badge/dependencies-0-111111?style=for-the-badge" />
+  <img alt="Outputs: SVG HTML PNG" src="https://img.shields.io/badge/outputs-SVG%20%C2%B7%20HTML%20%C2%B7%20PNG-111111?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <code>npx skills add 4etherieem/nutrition-facts</code>
+</p>
+
+<p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#examples">Examples</a> ·
+  <a href="#what-the-label-measures">What it measures</a> ·
+  <a href="#use-as-an-agent-skill">Agent skill</a>
+</p>
+
+---
+
+`nutrition-facts` turns a target into a black-and-white FDA-style **Nutrition Facts** card. The card is generated from local files or live registry metadata, then written as SVG, HTML, and optional PNG. Every number on the label is measured. Anything that cannot be verified is printed as `Not specified`.
 
 ## Why this exists
 
@@ -28,12 +50,33 @@ The HTML report keeps a **Verified Sources** table next to the card, so each mea
 
 These cards were generated from live npm and PyPI metadata and from this repository's own `SKILL.md`. Open the HTML reports for the source table behind each value.
 
-| npm: `express` | PyPI: `requests` | This skill |
-| :---: | :---: | :---: |
-| ![express Nutrition Facts](examples/express-npm.svg) | ![requests Nutrition Facts](examples/requests-pypi.svg) | ![nutrition-facts SKILL.md Nutrition Facts](examples/nutrition-facts-skill.svg) |
-| [HTML report](examples/express-npm.html) · [PNG](examples/express-npm.png) | [HTML report](examples/requests-pypi.html) · [PNG](examples/requests-pypi.png) | [HTML report](examples/nutrition-facts-skill.html) · [PNG](examples/nutrition-facts-skill.png) |
+<p align="center">
+  <img src="examples/showcase.png" alt="Nutrition Facts cards for express and the nutrition-facts skill" width="860" />
+</p>
 
-The `express` card reports a 74.8 KB unpacked size, 28 direct dependencies (`HEAVY`), no install hooks (`CLEAN`), MIT license, and the latest published version. The `requests` card reports package size, 4 core dependencies, wheel + sdist distribution, and Apache-2.0. The skill card reports estimated context load, bundled files, one executable script, and the hosts and env names found in the skill folder.
+<table align="center">
+  <tr>
+    <th align="center">npm: <code>express</code></th>
+    <th align="center">PyPI: <code>requests</code></th>
+    <th align="center">This skill</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="examples/express-npm.svg" alt="express Nutrition Facts" width="280" /></td>
+    <td align="center"><img src="examples/requests-pypi.svg" alt="requests Nutrition Facts" width="280" /></td>
+    <td align="center"><img src="examples/nutrition-facts-skill.svg" alt="nutrition-facts SKILL.md Nutrition Facts" width="280" /></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="examples/express-npm.html">HTML report</a> · <a href="examples/express-npm.png">PNG</a></td>
+    <td align="center"><a href="examples/requests-pypi.html">HTML report</a> · <a href="examples/requests-pypi.png">PNG</a></td>
+    <td align="center"><a href="examples/nutrition-facts-skill.html">HTML report</a> · <a href="examples/nutrition-facts-skill.png">PNG</a></td>
+  </tr>
+</table>
+
+<p align="center">
+  The <code>express</code> card reports a 74.8 KB unpacked size, 28 direct dependencies (<code>HEAVY</code>), no install hooks (<code>CLEAN</code>), MIT license, and the latest published version.<br />
+  The <code>requests</code> card reports package size, 4 core dependencies, wheel + sdist distribution, and Apache-2.0.<br />
+  The skill card reports estimated context load, bundled files, one executable script, and the hosts and env names found in the skill folder.
+</p>
 
 ## Quick start
 
@@ -235,6 +278,9 @@ This is an install-time fact sheet. It does not replace a full security review.
 ├── README.md
 ├── SKILL.md
 ├── LICENSE
+├── assets/
+│   ├── logo.png
+│   └── banner.png
 ├── scripts/
 │   └── nutrition_facts.py
 └── examples/
@@ -244,6 +290,7 @@ This is an install-time fact sheet. It does not replace a full security review.
     └── nutrition-facts-skill.{svg,html,png}
 ```
 
-## License
-
-[MIT](LICENSE) © 2026 4etherieem
+<p align="center">
+  <img src="assets/logo.png" alt="nutrition-facts logo" width="56" height="56" /><br />
+  <a href="LICENSE">MIT</a> © 2026 4etherieem
+</p>
